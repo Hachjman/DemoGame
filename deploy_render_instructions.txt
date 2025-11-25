@@ -1,0 +1,24 @@
+Hướng dẫn deploy dự án lên Render:
+
+1. Đảm bảo bạn đã có tài khoản Render và đã cài đặt Render CLI (nếu cần).
+
+2. Trong thư mục dự án, cấu hình file `render.yaml` như đã có sẵn:
+   - `buildCommand`: cd drawguess-server && npm install
+   - `startCommand`: cd drawguess-server && npm start
+   - Các biến môi trường đã được thiết lập sẵn.
+
+3. Đăng nhập vào Render và tạo một dịch vụ Web mới (Web Service).
+
+4. Kết nối dịch vụ với repository chứa dự án này (ví dụ GitHub).
+
+5. Render sẽ tự động chạy `buildCommand` và `startCommand` theo cấu hình trong `render.yaml` khi deploy.
+
+6. Dịch vụ sẽ chạy trên cổng 10000 (theo `PORT` trong biến môi trường).
+
+7. Truy cập URL do Render cung cấp để sử dụng ứng dụng.
+
+Lưu ý:
+- Đảm bảo trong `drawguess-server` có file `package.json` với script `start` để chạy server.
+- Nếu cần thay đổi cấu hình, chỉnh sửa `render.yaml` và push lên repo.
+
+Bạn có muốn tôi giúp bạn kiểm tra hoặc chuẩn bị thêm gì để deploy không?
